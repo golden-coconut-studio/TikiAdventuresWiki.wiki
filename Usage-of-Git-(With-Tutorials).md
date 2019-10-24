@@ -1,0 +1,14 @@
+TODO explain videos https://liveutad-my.sharepoint.com/personal/inaki_haba_live_u-tad_com/_layouts/15/onedrive.aspx?CID=55ec7b85-79a4-4f6f-813b-7afb7e06335b&FolderCTID=0x012000021D38292157F344BC556C5487175FC9&sortField=Modified&isAscending=true&id=%2Fpersonal%2Finaki_haba_live_u-tad_com%2FDocuments%2FGolden%20Coconut%20Studios%2FGithubTutorialVideos
+
+# Instalation 
+
+[**SourceTree** Download Link](https://www.sourcetreeapp.com)
+
+# Git funamentals - Cloning
+- Para obtener una copia de un repositorio existente se necesita clonarlo. Para ello primero debemos obtener el link del repositorio. En el inicio de la pagina del repositorio hay un botón de color verde 
+- Before being able to work with a repository, you will have to clone it. Cloning is taking the repository and its content from the web, and downloading it to your personal computer. You will then have a copy of the repository which you can edit personally. 
+In order to clone, after you've downloaded sourcetree, there should be a tab on the lopleft, there you should see the option "Clone". Press this button, and you can the fill in the repository adress, which you should be able to get in this website.
+![CloneButton](https://northeurope1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Fliveutad-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!7WOIKFVQTEyWkqAib06F4H3CZkIiKiVGp-qd4Y_8UrYsGoWUbfRiTbBmEY_K1HFY%2Fitems%2F01TRKELSU42UHRCR7OJFB3B5VSJNYF6E2I%3Fversion%3DPublished&access_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJub25lIn0.eyJhdWQiOiIwMDAwMDAwMy0wMDAwLTBmZjEtY2UwMC0wMDAwMDAwMDAwMDAvbGl2ZXV0YWQtbXkuc2hhcmVwb2ludC5jb21AOTMxMjZiOGUtOGYwZi00Yjg2LWIwMjAtNmVmZjllY2Y3OWU0IiwiaXNzIjoiMDAwMDAwMDMtMDAwMC0wZmYxLWNlMDAtMDAwMDAwMDAwMDAwIiwibmJmIjoiMTU1NjU4MDQ0NCIsImV4cCI6IjE1NTY2MDIwNDQiLCJlbmRwb2ludHVybCI6IlFkZGNUdUFGTTVtN1pRRllmNUNGZlZweU51WWlEQytkVkR2Wk1WSEtrK0k9IiwiZW5kcG9pbnR1cmxMZW5ndGgiOiIxMTgiLCJpc2xvb3BiYWNrIjoiVHJ1ZSIsImNpZCI6Ik9UaGtPV1EzT1dVdFlqQXdaUzA0TURBd0xUVTJORFF0WVRZNU4yUmpObU13TldGaSIsInZlciI6Imhhc2hlZHByb29mdG9rZW4iLCJzaXRlaWQiOiJNamc0T0RZelpXUXROVEExTlMwMFl6UmpMVGsyT1RJdFlUQXlNalptTkdVNE5XVXciLCJzaWduaW5fc3RhdGUiOiJbXCJrbXNpXCJdIiwibmFtZWlkIjoiMCMuZnxtZW1iZXJzaGlwfGluZ3JpZC5ndWVycmVyb0BsaXZlLnUtdGFkLmNvbSIsIm5paSI6Im1pY3Jvc29mdC5zaGFyZXBvaW50IiwiaXN1c2VyIjoidHJ1ZSIsImNhY2hla2V5IjoiMGguZnxtZW1iZXJzaGlwfDEwMDM3ZmZlYWU5NmY5MGVAbGl2ZS5jb20iLCJ0dCI6IjAiLCJ1c2VQZXJzaXN0ZW50Q29va2llIjoiMyJ9.aDFIYzE4dndXUDNVWGpnUFpicVYxMnNqa2dXajRqMUExS0xYT0s4dHJSUT0&encodeFailures=1&width=2880&height=1468&srcWidth=&srcHeight=)
+
+The following example videos shows all the steps
+> [Example video](https://liveutad-my.sharepoint.com/:v:/g/personal/inaki_haba_live_u-tad_com/EVSIdnX8rEBAop-8HSDxfvABCfaTuXRggUONR1c1mTppFQ?e=5I2K6v)
